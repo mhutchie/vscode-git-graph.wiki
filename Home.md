@@ -4,7 +4,14 @@
 
 View a Git Graph of your repository, and easily perform Git actions from the graph. Configurable to look the way you want!
 
+General Information:
 * [Readme](https://github.com/mhutchie/vscode-git-graph/blob/master/README.md)
 * [Context Menus](https://github.com/mhutchie/vscode-git-graph/wiki/Context-Menus)
+
+Release Information:
 * [Downloading & Installing Releases](https://github.com/mhutchie/vscode-git-graph/wiki/Downloading-&-Installing-Releases)
 * [Changelog](https://github.com/mhutchie/vscode-git-graph/blob/master/CHANGELOG.md)
+
+Contributing Information:
+* [Contributing](https://github.com/mhutchie/vscode-git-graph/blob/master/CONTRIBUTING.md)
+* [Code of Conduct](https://github.com/mhutchie/vscode-git-graph/blob/master/CODE_OF_CONDUCT.md)
