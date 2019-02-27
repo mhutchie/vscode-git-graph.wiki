@@ -1,5 +1,5 @@
 ## Normal Installation
-Releases are published on the [Visual Studio Code Marketplace](https://marketplace.visualstudio.com/items?itemName=mhutchie.git-graph) for normal installation and updates in Visual Studio Code.
+Releases are published on the [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=mhutchie.git-graph) for normal installation and updates in Visual Studio Code.
 
 ## Manual Installation
 Releases (both final and pre-release) are also available on GitHub for manual installation. To install a release:
