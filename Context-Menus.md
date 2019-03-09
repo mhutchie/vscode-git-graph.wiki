@@ -5,7 +5,7 @@ _Accessed by right clicking on a commit._
 - Add Tag
 - Create Branch from this Commit
 - Cherry Pick this Commit
-- Reverse this Commit
+- Revert this Commit
 - Reset current branch to this Commit
 - Copy Commit Hash to Clipboard
 
