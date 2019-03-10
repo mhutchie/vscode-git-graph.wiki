@@ -14,4 +14,5 @@ Release Information:
 
 Contributing Information:
 * [Contributing](https://github.com/mhutchie/vscode-git-graph/blob/master/CONTRIBUTING.md)
+* [Codebase Structure](https://github.com/mhutchie/vscode-git-graph/wiki/Codebase-Structure)
 * [Code of Conduct](https://github.com/mhutchie/vscode-git-graph/blob/master/CODE_OF_CONDUCT.md)
