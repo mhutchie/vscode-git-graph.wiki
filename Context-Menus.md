@@ -4,6 +4,7 @@ The page describes the options available in each of the context menu's.
 _Accessed by right clicking on a commit._
 - Add Tag
 - Create Branch from this Commit
+- Checkout this Commit
 - Cherry Pick this Commit
 - Revert this Commit
 - Reset current branch to this Commit
