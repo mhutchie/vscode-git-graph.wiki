@@ -15,10 +15,15 @@
     * Executes Git commands and parses output into the corresponding output objects
 * `diffDocProvider.ts`
     * Provides documents at specific commits, in order to view the commit file diff.
+* `gitGraphView.ts`
+    * Manages the creation of the webview
+    * Responsible for communication with the front end
 * `extension.ts`
     * Registers the `git-graph.view` command, and triggers webview creation
     * Registers the text document content document provider for commit diff viewing
     * Manages status bar icon
+* `extensionState.ts`
+    * Exposes get and set methods interfacing with the global and workspace Visual Studio Code extension Memento's 
 * `repoFileWatcher.ts`
     * Watches the current repository for file changes, triggering the view to refresh when needed.
     * Debounces file system events so that if multiple files change at once, only a single refresh is triggered.
@@ -28,9 +33,6 @@
 * `statusBarItem.ts`
     * Handles the creation of the Git Graph status bar item
     * Shows/hides the status bar item depending on the configuration setting and whether the active workspace contains any git repositories.
-* `gitGraphView.ts`
-    * Manages the creation of the webview
-    * Responsible for communication with the front end
 
 ### Webview front end
 * `main.ts`
