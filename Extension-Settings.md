@@ -53,3 +53,10 @@ This extension contributes the following settings:
     * Options:
         * `colour`: Show a colour icon which suits most Visual Studio Code colour themes
         * `grey`: Show a grey icon which suits Visual Studio Code colour themes that are predominantly grayscale
+
+This extension consumes the following settings:
+
+* `git.path`
+    * Specifies the path of a portable Git installation.
+    * Default: not set
+    * Type: String - File Path of the Git executable, for example `C:\Program Files\Git\bin\git.exe` on Windows
