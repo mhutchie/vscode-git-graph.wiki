@@ -9,6 +9,10 @@
 * `web/` Webview front end TypeScript files
 
 ### Extension back end
+* `avatarManager.ts`
+    * Manages fetching avatars from the various avatar providers.
+    * Saves avatars in a local cache.
+    * Sends a Data URI of the avatar to the frontend for display.
 * `config.ts`
     * Abstracts the Visual Studio Code workspace settings, providing default values for unset configuration variables.
 * `dataSource.ts`
