@@ -17,6 +17,10 @@ This extension contributes the following settings:
     * Options:
         * `Author Date`: Use the author date of a commit
         * `Commit Date`: Use the committer date of a commit
+* `git-graph.fetchAvatars`
+    * Fetch avatars of commit authors and committers. By enabling this setting, you consent to commit author and committer email addresses being sent GitHub, GitLab or Gravatar, depending on the repositories remote origin.
+    * Default: `false` (disabled)
+    * Type: Boolean
 * `git-graph.graphColours`
     * Specifies the colours used on the graph.
     * Default: `["#0085d9", "#d9008f", "#00d90a", "#d98500", "#a300d9", "#ff0000", "#00d9cc", "#e138e8", "#85d900", "#dc5b23", "#6f24d6", "#ffcc00" ]`
