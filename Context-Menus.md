@@ -11,18 +11,26 @@ _Accessed by right clicking on a commit._
 - Reset current branch to this Commit...
 - Copy Commit Hash to Clipboard
 
-## Branch Context Menu (Local)
+## Branch Context Menu (Local & Not Checked Out)
 _Accessed by right clicking on a local branches label._
 - Checkout Branch
 - Rename Branch...
 - Delete Branch...
 - Merge into current branch...
+- Copy Branch Name to Clipboard
+
+## Branch Context Menu (Local & Checked Out)
+_Accessed by right clicking on a local branches label._
+- Rename Branch...
+- Copy Branch Name to Clipboard
 
 ## Branch Context Menu (Remote)
 _Accessed by right clicking on a remote branches label._
 - Checkout Branch...
+- Copy Branch Name to Clipboard
 
 ## Tag Context Menu
 _Accessed by right clicking on a tag label._
 - Delete Tag...
 - Push Tag...
+- Copy Tag Name to Clipboard
