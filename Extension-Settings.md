@@ -39,6 +39,10 @@ This extension contributes the following settings:
     * Specifies the number of commits to load when the "Load More Commits" button is pressed (only shown when more commits are available).
     * Default: `100`
     * Type: Positive Integer
+* `git-graph.maxDepthOfRepoSearch`
+    * Specifies the maximum depth of subfolders to search when discovering repositories in the workspace.
+    * Default: `0` (don't search subfolders)
+    * Type: Positive Integer
 * `git-graph.showCurrentBranchByDefault`
     * Show the current branch by default when Git Graph is opened. Default: false (show all branches)
     * Default: `false`
