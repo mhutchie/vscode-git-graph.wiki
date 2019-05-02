@@ -8,7 +8,7 @@
 * `src/` Extension back end TypeScript files
 * `web/` Webview front end TypeScript files
 
-### Extension back end
+### Extension Back-end
 * `avatarManager.ts`
     * Manages fetching avatars from the various avatar providers.
     * Saves avatars in a local cache.
@@ -32,18 +32,23 @@
     * Watches the current repository for file changes, triggering the view to refresh when needed.
     * Debounces file system events so that if multiple files change at once, only a single refresh is triggered.
     * Provides a mute/unmute mechanism so that git commands don't trigger an unnecessary view refresh.
-* `repoFolderWatcher.ts`
+* `repoManager.ts`
     * Watches the current workspace folders to detect when repositories are added or removed, triggering the view to refresh when needed.
+    * Searches workspace subdirectories for repositories.
 * `statusBarItem.ts`
     * Handles the creation of the Git Graph status bar item
     * Shows/hides the status bar item depending on the configuration setting and whether the active workspace contains any git repositories.
 
-### Webview front end
+### Webview Front-end
 * `main.ts`
-    * Renders the front end (e.g. controls, commits, context menus, dialogs, ...)
-    * Responsible for communication with the back end
+    * Renders the front-end (e.g. controls, commits, context menus, dialogs, ...)
+    * Responsible for communication with the back-end
     * Manages event listeners
 * `graph.ts`
     * Graph generation and rendering
+    * Contains classes: Vertex, Branch & Graph
 * `dropdown.ts`
     * Custom dropdown element respecting the Visual Studio Code colour scheme
+    * Used by the repo and branch dropdowns in the top control bar
+* `utils.ts`
+    * Constants and helper methods used throughout the front-end
