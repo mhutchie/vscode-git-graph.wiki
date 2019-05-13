@@ -39,9 +39,11 @@ Specifies the colours used on the graph.
 
 ### Graph Style
 Specifies the style of the transitions between branches on the graph.
+
 | Rounded | Angular |
 |:-------:|:-------:|
 |![Graph Style - Rounded](https://github.com/mhutchie/vscode-git-graph/wiki/resources/graphStyle-rounded.png)|![Graph Style - Angular](https://github.com/mhutchie/vscode-git-graph/wiki/resources/graphStyle-angular.png)|
+
 * Setting: `git-graph.graphStyle`
 * Default: `rounded`
 * Options:
@@ -92,9 +94,9 @@ Specifies the colour theme of the icon displayed on the Git Graph tab.
 * Default: `colour`
 * Options:
     * `colour`: Show a colour icon which suits most Visual Studio Code colour themes
-    ![Tab Icon Colour Theme - Colour](https://github.com/mhutchie/vscode-git-graph/wiki/resources/tabIconColourTheme-colour.png)
+    * ![Tab Icon Colour Theme - Colour](https://github.com/mhutchie/vscode-git-graph/wiki/resources/tabIconColourTheme-colour.png)
     * `grey`: Show a grey icon which suits Visual Studio Code colour themes that are predominantly grayscale
-    ![Tab Icon Colour Theme - Grey](https://github.com/mhutchie/vscode-git-graph/wiki/resources/tabIconColourTheme-grey.png)
+    * ![Tab Icon Colour Theme - Grey](https://github.com/mhutchie/vscode-git-graph/wiki/resources/tabIconColourTheme-grey.png)
 
 ## Consumed Settings
 This extension consumes the following settings:
