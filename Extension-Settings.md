@@ -8,6 +8,14 @@ Automatically center the commit details view when it is opened.
 * Default: `true`
 * Type: Boolean
 
+### Commit Details View Location
+Specifies where the Commit Details View is rendered in Git Graph view.
+* Setting: `git-graph.commitDetailsViewLocation`
+* Default: `Inline`
+* Options:
+    * `Inline`: Show the Commit Details View inline with the graph
+    * `Docked to Bottom`: Show the Commit Details View docked to the bottom of the Git Graph view
+
 ### Date Format
 Specifies the date format to be used in the date column of the graph.
 * Setting: `git-graph.dateFormat`
