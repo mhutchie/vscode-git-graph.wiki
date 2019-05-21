@@ -26,6 +26,7 @@ _Accessed by right clicking on a local branches label._
 
 ## Branch Context Menu (Remote)
 _Accessed by right clicking on a remote branches label._
+- Delete Remote Branch...
 - Checkout Branch...
 - Copy Branch Name to Clipboard
 
