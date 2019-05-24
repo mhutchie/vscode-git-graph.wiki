@@ -11,6 +11,12 @@ _Accessed by right clicking on a commit._
 - Reset current branch to this Commit...
 - Copy Commit Hash to Clipboard
 
+## Uncommitted Changes Context Menu
+_Accessed by right clicking on the uncommitted changes._
+- Reset uncommitted changes...
+- Clean untracked files...
+- Open Source Control View
+
 ## Branch Context Menu (Local & Not Checked Out)
 _Accessed by right clicking on a local branches label._
 - Checkout Branch

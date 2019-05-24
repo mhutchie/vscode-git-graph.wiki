@@ -8,6 +8,12 @@ Automatically center the commit details view when it is opened.
 * Default: `true`
 * Type: Boolean
 
+### Combine Local And Remote Branch Labels
+Combine local and remote branch labels if they refer to the same branch, and are on the same commit.
+* Setting: `git-graph.combineLocalAndRemoteBranchLabels`
+* Default: `true`
+* Type: Boolean
+
 ### Commit Details View Location
 Specifies where the Commit Details View is rendered in Git Graph view.
 * Setting: `git-graph.commitDetailsViewLocation`
@@ -15,6 +21,13 @@ Specifies where the Commit Details View is rendered in Git Graph view.
 * Options:
     * `Inline`: Show the Commit Details View inline with the graph
     * `Docked to Bottom`: Show the Commit Details View docked to the bottom of the Git Graph view
+
+### Custom Branch Glob Patterns
+An array of Custom Branch Glob Patterns to be shown in the 'Branches' dropdown.
+* Setting: `git-graph.customBranchGlobPatterns`
+* Default: `[]`
+* Type: Array
+* Example: `[{"name": "Feature Requests", "glob": "heads/feature/*"}]`
 
 ### Date Format
 Specifies the date format to be used in the date column of the graph.
@@ -76,6 +89,29 @@ Specifies the maximum depth of subfolders to search when discovering repositorie
 * Default: `0` (don't search subfolders)
 * Type: Positive Integer
 
+### Open Diff Tab Location
+Specifies which pane the Visual Studio Code Diff is opened in.
+* Setting: `git-graph.openDiffTabLocation`
+* Default: `Active`
+* Options:
+    * `Active`: Open Visual Studio Code Diff in the Active Pane
+    * `Beside`: Open Visual Studio Code Diff beside the Active Pane
+
+### Reference Label Alignment
+Specifies how branch and tag reference labels are aligned for each commit.
+* Setting: `git-graph.referenceLabelAlignment`
+* Default: `Normal`
+* Options:
+    * `Normal`: Show branch & tag labels on the left of the commit message in the 'Description' column.
+    * `Branches (on the left) & Tags (on the right)`: Show branch labels on the left of the commit message in the 'Description' column, and tag labels on the right.
+    * `Branches (aligned to the graph) & Tags (on the right)`: Show branch labels aligned to the graph in the 'Graph' column, and tag labels on the right in the 'Description' column.
+
+### Retain Context When Hidden
+Specifies if the Git Graph view Visual Studio Code context is kept when the panel is no longer visible (e.g. moved to background tab). Enabling this setting will make Git Graph load significantly faster when switching back to the Git Graph tab, however has a higher memory overhead.
+* Setting: `git-graph.retainContextWhenHidden`
+* Default: `false`
+* Type: Boolean
+
 ### Show Current Branch By Default
 Show the current branch by default when Git Graph is opened. Default: false (show all branches)
 * Setting: `git-graph.showCurrentBranchByDefault`
@@ -95,6 +131,14 @@ Show uncommitted changes (set to false to decrease load time on large repositori
 * Setting: `git-graph.showUncommittedChanges`
 * Default: `true`
 * Type: Boolean
+
+### Source Code Provider Integration Location
+Specifies where the 'View Git Graph' action appears on the title of SCM Providers.
+* Setting: `git-graph.sourceCodeProviderIntegrationLocation`
+* Default: `Inline`
+* Options:
+    * `Inline`: Show the 'View Git Graph' action on the title of SCM Providers
+    * `More Actions`: Show the 'View Git Graph' action in the 'More Actions...' menu on the title of SCM Providers
 
 ### Tab Icon Colour Theme
 Specifies the colour theme of the icon displayed on the Git Graph tab.
