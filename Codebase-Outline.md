@@ -1,12 +1,12 @@
 ### Directory Structure:
 * `.github/` GitHub configuration files
 * `.vscode/` Visual Studio Code configuration files
-* `media/` Transpiled TypeScript output of the `web` folder, and stylesheets
+* `media/` Transpiled TypeScript output of the `web` folder
 * `node_modules/` Required node modules installed by running `npm install`
 * `out/` Transpiled TypeScript output of `src` folder
 * `resources/` Media resources (e.g. icon and readme animations)
 * `src/` Extension back end TypeScript files
-* `web/` Webview front end TypeScript files
+* `web/` Webview front end TypeScript and CSS files
 
 ### Extension Back-end
 * `avatarManager.ts`
