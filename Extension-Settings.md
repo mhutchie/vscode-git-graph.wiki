@@ -46,6 +46,15 @@ Specifies the date type to be displayed throughout Git Graph, either the author 
     * `Author Date`: Use the author date of a commit
     * `Commit Date`: Use the committer date of a commit
 
+### Default Column Visibility
+An object specifying the default visibility of the Date, Author & Commit columns. Each columns visibility is defined by a boolean, such that `true` => visible, and `false` => hidden.
+* Setting: `git-graph.defaultColumnVisibility`
+* Default: `{"Date": true, "Author": true, "Commit": true}`
+* Type: Object
+    * `Date`: boolean
+    * `Author`: boolean
+    * `Commit`: boolean
+
 ### Fetch Avatars
 Fetch avatars of commit authors and committers. By enabling this setting, you consent to commit author and committer email addresses being sent GitHub, GitLab or Gravatar, depending on the repositories remote origin.
 * Setting: `git-graph.fetchAvatars`
