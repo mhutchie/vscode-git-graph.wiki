@@ -1,7 +1,7 @@
 ### Directory Structure:
 * `.github/` GitHub configuration files
 * `.vscode/` Visual Studio Code configuration files
-* `media/` Transpiled TypeScript output of the `web` folder
+* `media/` Transpiled TypeScript and CSS output of the `web` folder
 * `node_modules/` Required node modules installed by running `npm install`
 * `out/` Transpiled TypeScript output of `src` folder
 * `resources/` Media resources (e.g. icon and readme animations)
@@ -52,3 +52,24 @@
     * Used by the repo and branch dropdowns in the top control bar
 * `utils.ts`
     * Constants and helper methods used throughout the front-end
+
+### Message Passing
+The front and back end components of the application communicate using the standard Node.js Child Process message passing pattern, in the files `src/gitGraphView.ts` _(back end)_ and `web/main.ts` _(front end)_.
+
+Messages sent from the front end to the back end are all of type `RequestMessage`, and the alternate direction are all of type `ResponseMessage`. 
+
+```
+RequestMessage = {
+    command: '<command_name>',
+    command specific request arguments
+}
+```
+```
+ResponseMessage = {
+    command: '<command_name>',
+    command specific data fields,
+    An argument to indicate if the command ran successfully or an error occurred. Either:
+        error: string | null (null => no error occurred, otherwise => error message)
+        success: boolean (true => command successful, false => command failed)
+}
+```
