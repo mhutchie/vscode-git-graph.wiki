@@ -93,7 +93,7 @@ Specifies the number of commits to load when the "Load More Commits" button is p
 * Type: Positive Integer
 
 ### Max Depth Of Repo Search
-Specifies the maximum depth of subfolders to search when discovering repositories in the workspace.
+Specifies the maximum depth of subfolders to search when discovering repositories in the workspace. Note: Sub-repos are not automatically detected when searching subfolders, however they can be manually added by running the command "Git Graph: Add Git Repository" in the Command Palette.
 * Setting: `git-graph.maxDepthOfRepoSearch`
 * Default: `0` (don't search subfolders)
 * Type: Positive Integer
@@ -105,6 +105,12 @@ Specifies which pane the Visual Studio Code Diff is opened in.
 * Options:
     * `Active`: Open Visual Studio Code Diff in the Active Pane
     * `Beside`: Open Visual Studio Code Diff beside the Active Pane
+
+### Open To The Repo Of The Active Text Editor Document
+Open Git Graph to the repository containing the active Text Editor document.
+* Setting: `git-graph.openToTheRepoOfTheActiveTextEditorDocument`
+* Default: `false`
+* Type: Boolean
 
 ### Reference Label Alignment
 Specifies how branch and tag reference labels are aligned for each commit.
@@ -118,7 +124,7 @@ Specifies how branch and tag reference labels are aligned for each commit.
 ### Retain Context When Hidden
 Specifies if the Git Graph view Visual Studio Code context is kept when the panel is no longer visible (e.g. moved to background tab). Enabling this setting will make Git Graph load significantly faster when switching back to the Git Graph tab, however has a higher memory overhead.
 * Setting: `git-graph.retainContextWhenHidden`
-* Default: `false`
+* Default: `true`
 * Type: Boolean
 
 ### Show Current Branch By Default

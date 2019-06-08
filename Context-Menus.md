@@ -25,11 +25,13 @@ _Accessed by right clicking on a local branches label._
 - Delete Branch...
 - Merge into current branch...
 - Rebase current branch on Branch...
+- Push Branch... _(if remotes exist)_
 - Copy Branch Name to Clipboard
 
 ## Branch Context Menu (Local & Checked Out)
 _Accessed by right clicking on a local branches label._
 - Rename Branch...
+- Push Branch... _(if remotes exist)_
 - Copy Branch Name to Clipboard
 
 ## Branch Context Menu (Remote)
@@ -41,7 +43,7 @@ _Accessed by right clicking on a remote branches label._
 ## Tag Context Menu
 _Accessed by right clicking on a tag label._
 - Delete Tag...
-- Push Tag...
+- Push Tag... _(if remotes exist)_
 - Copy Tag Name to Clipboard
 
 ## Column Visibility Context Menu
