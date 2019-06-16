@@ -93,10 +93,12 @@ Specifies the number of commits to load when the "Load More Commits" button is p
 * Type: Positive Integer
 
 ### Max Depth Of Repo Search
-Specifies the maximum depth of subfolders to search when discovering repositories in the workspace. Note: Sub-repos are not automatically detected when searching subfolders, however they can be manually added by running the command "Git Graph: Add Git Repository" in the Command Palette.
+Specifies the maximum depth of subfolders to search when discovering repositories in the workspace.
 * Setting: `git-graph.maxDepthOfRepoSearch`
 * Default: `0` (don't search subfolders)
 * Type: Positive Integer
+
+Note: Sub-repos are not automatically detected when searching subfolders, however they can be manually added by running the command "Git Graph: Add Git Repository" in the Command Palette.
 
 ### Open Diff Tab Location
 Specifies which pane the Visual Studio Code Diff is opened in.
