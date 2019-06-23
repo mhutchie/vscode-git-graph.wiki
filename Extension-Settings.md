@@ -29,6 +29,13 @@ An array of Custom Branch Glob Patterns to be shown in the 'Branches' dropdown.
 * Type: Array
 * Example: `[{"name": "Feature Requests", "glob": "heads/feature/*"}]`
 
+### Custom Emoji Shortcode Mappings
+An array of custom Emoji Shortcode mappings
+* Setting: `git-graph.customEmojiShortcodeMappings`
+* Default: `[]`
+* Type: Array
+* Example: `[{"shortcode": ":sparkles:", "emoji":"✨"}]`
+
 ### Date Format
 Specifies the date format to be used in the date column of the graph.
 * Setting: `git-graph.dateFormat`
@@ -99,6 +106,12 @@ Specifies the maximum depth of subfolders to search when discovering repositorie
 * Type: Positive Integer
 
 Note: Sub-repos are not automatically detected when searching subfolders, however they can be manually added by running the command "Git Graph: Add Git Repository" in the Command Palette.
+
+### Mute Merge Commits
+Show merge commits with a muted text color.
+* Setting: `git-graph.muteMergeCommits`
+* Default: `true`
+* Type: Boolean
 
 ### Open Diff Tab Location
 Specifies which pane the Visual Studio Code Diff is opened in.
