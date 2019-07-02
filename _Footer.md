@@ -1,0 +1,1 @@
+If you have any questions about the content of this page, or anything related to Git Graph, please chat with us on [Gitter](https://gitter.im/mhutchie/vscode-git-graph)!
