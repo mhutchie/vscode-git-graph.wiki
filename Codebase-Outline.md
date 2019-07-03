@@ -1,6 +1,6 @@
 ### Directory Structure:
 * `.github/` GitHub configuration files
-* `.vscode/` Visual Studio Code configuration files
+* `.vscode/` Visual Studio Code configuration files & extension packaging scripts
 * `media/` Transpiled TypeScript and CSS output of the `web` folder
 * `node_modules/` Required node modules installed by running `npm install`
 * `out/` Transpiled TypeScript output of `src` folder
