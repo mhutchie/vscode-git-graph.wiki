@@ -9,6 +9,9 @@
 * `web/` Webview front end TypeScript and CSS files
 
 ### Extension Back-end
+* `askpass/*`
+    * Integration with askpass (used by Git to prompt the user for credentials for remotes).
+    * It creates an IPC channel and sets environment variables so that askpass credential requests from Git commands (run in child processes) are received by the extension, which can then prompt the user to provide the credentials.
 * `avatarManager.ts`
     * Manages fetching avatars from the various avatar providers.
     * Saves avatars in a local cache.
@@ -40,23 +43,25 @@
     * Shows/hides the status bar item depending on the configuration setting and whether the active workspace contains any git repositories.
 
 ### Webview Front-end
+* `dropdown.ts`
+    * Custom dropdown element respecting the Visual Studio Code colour scheme
+    * Used by the repo and branch dropdowns in the top control bar
+* `findWidget.ts`
+    * Implementation of the Find Widget used to search commits, and highlight & navigate between matches.
+* `graph.ts`
+    * Graph generation and rendering
+    * Contains classes: Vertex, Branch & Graph
 * `main.ts`
     * Renders the front-end (e.g. controls, commits, context menus, dialogs, ...)
     * Responsible for communication with the back-end
     * Manages event listeners
-* `graph.ts`
-    * Graph generation and rendering
-    * Contains classes: Vertex, Branch & Graph
-* `dropdown.ts`
-    * Custom dropdown element respecting the Visual Studio Code colour scheme
-    * Used by the repo and branch dropdowns in the top control bar
 * `utils.ts`
     * Constants and helper methods used throughout the front-end
 
 ### Message Passing
 The front and back end components of the application communicate using the standard Node.js Child Process message passing pattern, in the files `src/gitGraphView.ts` _(back end)_ and `web/main.ts` _(front end)_.
 
-Messages sent from the front end to the back end are all of type `RequestMessage`, and the alternate direction are all of type `ResponseMessage`. 
+Messages sent from the front end to the back end are all of type `RequestMessage`.
 
 ```
 RequestMessage = {
@@ -64,12 +69,20 @@ RequestMessage = {
     command specific request arguments
 }
 ```
+
+Messages sent from the back end to the front end are all of type `ResponseMessage`. There are two types of response messages, depending on the type of error produced by the specific command:
+* All Git commands use the `error` variant, as they can provide a useful error message to the user.
 ```
 ResponseMessage = {
     command: '<command_name>',
-    command specific data fields,
-    An argument to indicate if the command ran successfully or an error occurred. Either:
-        error: string | null (null => no error occurred, otherwise => error message)
-        success: boolean (true => command successful, false => command failed)
+    <command specific data fields>,
+    error: string | null (null => no error occurred, otherwise => error message)
+}
+```
+* Commands that don't provide a useful error output & are likely to never throw an error (e.g. copying data to the clipboard) use the `success` variant, and just return a boolean to indicate success or failure.
+```
+ResponseMessage = {
+    command: '<command_name>',
+    success: boolean (true => command successful, false => command failed)
 }
 ```
