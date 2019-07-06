@@ -26,3 +26,7 @@ The feature sizes are outlined in the below table:
 When a pull request is raised, I review it before I do any other work on this extension. If it all looks good, or requires minimal changes, it will be merged as soon as possible. However, if the pull request will likely require more than two hours of my own implementation work, it is prioritised similarly to the issue it relates to (I have to be fair to others who have requested higher priority features).
 
 Note: If you have a feature that you'd like to implement yourself, please raise it as a feature request before you begin working on it. I always respond as soon as possible (within a few hours during the day & evening AEST). This is so that I can give you some helpful pointers of where to start, what to look out for, etc., which ultimately makes it faster, easier, and more seamless for people new to the codebase to implement the features they'd like.
+
+### Code Improvement
+
+Along with the issues and pull requests described above, some time is also spent each release on code improvement. I find that this is necessary to ensure that new skills and learnings outside of working issue-to-issue are applied to the rest of the codebase to ensure that it is healthy and well maintained. In the long run this has significant benefits and time savings, and more than offsets the relatively small amount time spent each release.
