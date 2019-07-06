@@ -9,6 +9,7 @@ Release Information:
 
 Contributing Information:
 * [Contributing](https://github.com/mhutchie/vscode-git-graph/blob/master/CONTRIBUTING.md)
+* [Issue Prioritisation](https://github.com/mhutchie/vscode-git-graph/wiki/Issue-Prioritisation)
 * [Codebase Outline](https://github.com/mhutchie/vscode-git-graph/wiki/Codebase-Outline)
 * [Code of Conduct](https://github.com/mhutchie/vscode-git-graph/blob/master/CODE_OF_CONDUCT.md)
 
