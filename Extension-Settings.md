@@ -22,6 +22,15 @@ Specifies where the Commit Details View is rendered in Git Graph view.
     * `Inline`: Show the Commit Details View inline with the graph
     * `Docked to Bottom`: Show the Commit Details View docked to the bottom of the Git Graph view
 
+### Commit Ordering
+Specifies the order of commits on the Git Graph view. See [git log](https://git-scm.com/docs/git-log#_commit_ordering) for more information on each order option.
+* Setting: `git-graph.commitOrdering`
+* Default: `date`
+* Options:
+    * `date`: Show commits in the commit timestamp order.
+    * `author-date`: Show commits in the author timestamp order.
+    * `topo`: Avoid showing commits on multiple lines of history intermixed.
+
 ### Custom Branch Glob Patterns
 An array of Custom Branch Glob Patterns to be shown in the 'Branches' dropdown.
 * Setting: `git-graph.customBranchGlobPatterns`
