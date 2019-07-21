@@ -43,6 +43,7 @@ _Accessed by right clicking on a remote branches label._
 
 ## Tag Context Menu
 _Accessed by right clicking on a tag label._
+- View Details _(if annotated tag)_
 - Delete Tag...
 - Push Tag... _(if remotes exist)_
 - Copy Tag Name to Clipboard
