@@ -196,4 +196,4 @@ This extension consumes the following settings:
 Specifies the path of a portable Git installation.
 * Setting: `git.path`
 * Default: not set
-* Type: String - File Path of the Git executable, for example `C:\Program Files\Git\bin\git.exe` on Windows
+* Type: String - Path and filename of the Git executable, for example `C:\Program Files\Git\bin\git.exe` on Windows
