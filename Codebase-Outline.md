@@ -22,15 +22,17 @@
     * Executes Git commands and parses output into the corresponding output objects
 * `diffDocProvider.ts`
     * Provides documents at specific commits, in order to view the commit file diff.
-* `gitGraphView.ts`
-    * Manages the creation of the webview
-    * Responsible for communication with the front end
 * `extension.ts`
     * Registers the `git-graph.view` command, and triggers webview creation
     * Registers the text document content document provider for commit diff viewing
     * Manages status bar icon
 * `extensionState.ts`
-    * Exposes get and set methods interfacing with the global and workspace Visual Studio Code extension Memento's 
+    * Exposes get and set methods interfacing with the global and workspace Visual Studio Code extension Memento's
+* `gitGraphView.ts`
+    * Manages the creation and disposal of the Webview
+    * Responsible for communication with the front end, and making passing requests onto the appropriate backend function.
+* `logger.ts`
+    * Provides logging via a Visual Studio Code Output Channel with a set of easy to use methods.
 * `repoFileWatcher.ts`
     * Watches the current repository for file changes, triggering the view to refresh when needed.
     * Debounces file system events so that if multiple files change at once, only a single refresh is triggered.
@@ -41,13 +43,16 @@
 * `statusBarItem.ts`
     * Handles the creation of the Git Graph status bar item
     * Shows/hides the status bar item depending on the configuration setting and whether the active workspace contains any git repositories.
+* `utils.ts`
+    * Provides a variety of general purpose utility functions to support the other classes.
+    * Provides some extension specific wrappers to some Visual Studio Code API integrations.
 
 ### Webview Front-end
 * `dropdown.ts`
     * Custom dropdown element respecting the Visual Studio Code colour scheme
     * Used by the repo and branch dropdowns in the top control bar
 * `findWidget.ts`
-    * Implementation of the Find Widget used to search commits, and highlight & navigate between matches.
+    * Implementation of the Find Widget, that is used to search commits, and highlight & navigate between matches.
 * `graph.ts`
     * Graph generation and rendering
     * Contains classes: Vertex, Branch & Graph
@@ -55,11 +60,13 @@
     * Renders the front-end (e.g. controls, commits, context menus, dialogs, ...)
     * Responsible for communication with the back-end
     * Manages event listeners
+* `settingsWidget.ts`
+    * Implementation of the Settings Widget, that is used to view and update the repositories Git configuration.
 * `utils.ts`
     * Constants and helper methods used throughout the front-end
 
 ### Message Passing
-The front and back end components of the application communicate using the standard Node.js Child Process message passing pattern, in the files `src/gitGraphView.ts` _(back end)_ and `web/main.ts` _(front end)_.
+The front and back end components of the extension communicate using the standard Node.js Child Process message passing pattern, in the files `src/gitGraphView.ts` _(back end)_ and `web/main.ts` _(front end)_.
 
 Messages sent from the front end to the back end are all of type `RequestMessage`.
 
@@ -86,3 +93,11 @@ ResponseMessage = {
     success: boolean (true => command successful, false => command failed)
 }
 ```
+
+### Types
+Git Graph uses TypeScript across all code to ensure type safety, increase the speed of development, and provide transpiling to allow the latest JavaScript features to be used while still targeting the supported ES versions in Visual Studio Code. The pattern used by this extension for type definition is as follows. 
+
+Types can be defined in three different locations within this extension:
+* Class specific types that will only be used within a single file are included in the same file as they are used (either at the top or bottom).
+* Types used across multiple classes in the backend code are defined in `src/types.ts`. All types defined in `src/types` are made available to the frontend via the `GG` namespace (after backend compilation). Types defined here are typically data, config, or message related as they are used across the entire extension.
+* Types used across multiple classes in the frontend code are defined in `web/global.d.ts`.
