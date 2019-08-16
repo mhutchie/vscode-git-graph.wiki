@@ -71,11 +71,54 @@ An object specifying the default visibility of the Date, Author & Commit columns
     * `Author`: boolean
     * `Commit`: boolean
 
+### Dialog Defaults
+Set the default options on the following dialogs:
+* Add Tag Dialog
+    * Default type of the tag being added.
+        * Setting: `git-graph.dialog.addTag.type`
+        * Default: `Annotated`
+        * Type: `Annotated` | `Lightweight`
+* Create Branch Dialog
+    * Default state of the "Check out" checkbox.
+        * Setting: `git-graph.dialog.createBranch.checkOut`
+        * Default: `false`
+        * Type: Boolean
+* Merge Dialog
+    * Default state of the "Create a new commit even if fast-forward is possible" checkbox.
+        * Setting: `git-graph.dialog.merge.noFastForward`
+        * Default: `true`
+        * Type: Boolean
+    * Default state of the "Squash commits" checkbox.
+        * Setting: `git-graph.dialog.merge.squashCommits`
+        * Default: `false`
+        * Type: Boolean
+* Rebase Dialog
+    * Default state of the "Ignore Date (non-interactive rebase only)" checkbox.
+        * Setting: `git-graph.dialog.rebase.ignoreDate`
+        * Default: `true`
+        * Type: Boolean
+    * Default state of the "Launch Interactive Rebase in new Terminal" checkbox.
+        * Setting: `git-graph.dialog.rebase.launchInteractiveRebase`
+        * Default: `false`
+        * Type: Boolean
+
+### Fetch And Prune
+Before fetching from remote(s) using the Fetch button on the Git Graph View Control Bar, remove any remote-tracking references that no longer exist on the remote(s).
+* Setting: `git-graph.fetchAndPrune`
+* Default: `false` (disabled)
+* Type: Boolean
+
 ### Fetch Avatars
 Fetch avatars of commit authors and committers. By enabling this setting, you consent to commit author and committer email addresses being sent GitHub, GitLab or Gravatar, depending on the repositories remote origin.
 * Setting: `git-graph.fetchAvatars`
 * Default: `false` (disabled)
 * Type: Boolean
+
+### File Encoding
+The character set encoding used when retrieving a specific version of repository files (e.g. in the Diff View). A list of all supported encodings can be found [here](https://github.com/ashtuchkin/iconv-lite/wiki/Supported-Encodings).
+* Setting: `git-graph.fileEncoding`
+* Default: `utf8`
+* Type: String
 
 ### Graph Colours
 Specifies the colours used on the graph.
@@ -101,6 +144,13 @@ Specifies the number of commits to initially load.
 * Setting: `git-graph.initialLoadCommits`
 * Default: `300`
 * Type: Positive Integer
+
+### Integrated Terminal Shell
+Specifies the path and filename of the Shell executable to be used by the Visual Studio Code Integrated Terminal, when opened by Git Graph during Interactive Rebase's. For example, to use Git Bash on Windows this setting would commonly be set to `C:\Program Files\Git\bin\bash.exe`. If this setting is left blank, the default Shell is used.
+* Setting: `git-graph.integratedTerminalShell`
+* Default: ""
+* Type: String
+* For security reasons, this setting can only be specified in the User Settings, not in the Workspace Settings.
 
 ### Load More Commits
 Specifies the number of commits to load when the "Load More Commits" button is pressed (only shown when more commits are available).
@@ -188,6 +238,12 @@ Specifies the colour theme of the icon displayed on the Git Graph tab.
     * ![Tab Icon Colour Theme - Colour](https://github.com/mhutchie/vscode-git-graph/wiki/resources/tabIconColourTheme-colour.png)
     * `grey`: Show a grey icon which suits Visual Studio Code colour themes that are predominantly grayscale
     * ![Tab Icon Colour Theme - Grey](https://github.com/mhutchie/vscode-git-graph/wiki/resources/tabIconColourTheme-grey.png)
+
+### Use Mailmap
+Respect [.mailmap](https://git-scm.com/docs/git-check-mailmap#_mapping_authors) files when displaying author & committer names and email addresses.
+* Setting: `git-graph.useMailmap`
+* Default: `false`
+* Type: Boolean
 
 ## Consumed Settings
 This extension consumes the following settings:
