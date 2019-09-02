@@ -12,7 +12,6 @@ As Git Graph requires a Git executable to be present on the users computer to ru
         - All directories in `process.env['PATH']`
 
 ### Notes
-* If you change `git.path`, Git Graph will only use it if there is no known Git executable, or the last known Git executable no longer exists.
 * If you use `git.path`, make sure:
     * It is the _**path and file name**_ of a Git executable (e.g. `C:\Program Files\Git\bin\git.exe`).
     * Backslashes are correctly escaped for JSON (e.g. `"git.path": "C:\\Program Files\\Git\\bin\\git.exe"`)
