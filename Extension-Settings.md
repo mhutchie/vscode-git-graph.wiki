@@ -201,8 +201,14 @@ Specifies if the Git Graph view Visual Studio Code context is kept when the pane
 * Default: `true`
 * Type: Boolean
 
+### Show Commits Only Referenced By Tags
+Show commits that are only referenced by tags in Git Graph.
+* Setting: `git-graph.showCommitsOnlyReferencedByTags`
+* Default: `true`
+* Type: Boolean
+
 ### Show Current Branch By Default
-Show the current branch by default when Git Graph is opened. Default: false (show all branches)
+Show the current branch by default when Git Graph is opened.
 * Setting: `git-graph.showCurrentBranchByDefault`
 * Default: `false`
 * Type: Boolean
