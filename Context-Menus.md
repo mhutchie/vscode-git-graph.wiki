@@ -41,6 +41,14 @@ _Accessed by right clicking on a remote branches label._
 - Pull into current branch...
 - Copy Branch Name to Clipboard
 
+## Stash Context Menu
+_Accessed by right clicking on a stash commit or stash label._
+- Apply Stash...
+- Create Branch from Stash...
+- Drop Stash...
+- Copy Stash Name to Clipboard
+- Copy Stash Hash to Clipboard
+
 ## Tag Context Menu
 _Accessed by right clicking on a tag label._
 - View Details _(if annotated tag)_
