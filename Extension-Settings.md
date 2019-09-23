@@ -101,6 +101,21 @@ Set the default options on the following dialogs:
         * Setting: `git-graph.dialog.rebase.launchInteractiveRebase`
         * Default: `false`
         * Type: Boolean
+* Reset Current Branch to Commit Dialog
+    * Default mode to be used for the reset action.
+        * Setting: `git-graph.dialog.resetCurrentBranchToCommit.mode`
+        * Default: `Mixed`
+        * Type: `Soft` | `Mixed` | `Hard`
+* Reset Uncommitted Changes Dialog
+    * Default mode to be used for the reset action.
+        * Setting: `git-graph.dialog.resetUncommittedChanges.mode`
+        * Default: `Mixed`
+        * Type: `Mixed` | `Hard`
+* Stash Uncommitted Changes Dialog
+    * Default state of the "Include Untracked" checkbox.
+        * Setting: `git-graph.dialog.stashUncommittedChanges.includeUntracked`
+        * Default: `true`
+        * Type: Boolean
 
 ### Fetch And Prune
 Before fetching from remote(s) using the Fetch button on the Git Graph View Control Bar, remove any remote-tracking references that no longer exist on the remote(s).
