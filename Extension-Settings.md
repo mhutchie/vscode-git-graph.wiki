@@ -50,8 +50,10 @@ Specifies the date format to be used in the date column of the graph.
 * Setting: `git-graph.dateFormat`
 * Default: `Date & Time`
 * Options:
-    * `Date & Time`: Show the date and time, for example "19 Mar 2019 21:34"
-    * `Date Only`: Show the date only, for example "19 Mar 2019"
+    * `Date & Time`: Show the date and time, for example "24 Mar 2019 21:34"
+    * `Date Only`: Show the date only, for example "24 Mar 2019"
+    * `ISO Date & Time`: Show the ISO date and time, for example "2019-03-24 21:34"
+    * `ISO Date Only`: Show the ISO date only, for example "2019-03-24"
     * `Relative`: Show relative times, for example "5 minutes ago"
 
 ### Date Type
@@ -74,6 +76,10 @@ An object specifying the default visibility of the Date, Author & Commit columns
 ### Dialog Defaults
 Set the default options on the following dialogs:
 * Add Tag Dialog
+    * Default state of the field indicating whether the tag should be pushed to a remote once it is added.
+        * Setting: `git-graph.dialog.addTag.pushToRemote`
+        * Default: `false`
+        * Type: Boolean
     * Default type of the tag being added.
         * Setting: `git-graph.dialog.addTag.type`
         * Default: `Annotated`
