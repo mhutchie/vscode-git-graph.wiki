@@ -31,7 +31,8 @@ Specifies the order of commits on the Git Graph view. See [git log](https://git-
     * `author-date`: Show commits in the author timestamp order.
     * `topo`: Avoid showing commits on multiple lines of history intermixed.
 
-### Context Menu Actions Visibility - Coming soon in Git Graph 1.18.0
+### Context Menu Actions Visibility
+#### Coming soon in Git Graph 1.18.0
 Customise which context menu actions are visible. For example, if you only want to hide the rebase action from the branch context menu, a suitable value for this setting is `{ "branch": { "rebaseCurrentOn": false } }`.
 * Setting: `git-graph.contextMenuActionsVisibility`
 * Type: `object`
