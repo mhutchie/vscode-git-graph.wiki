@@ -31,6 +31,68 @@ Specifies the order of commits on the Git Graph view. See [git log](https://git-
     * `author-date`: Show commits in the author timestamp order.
     * `topo`: Avoid showing commits on multiple lines of history intermixed.
 
+### Context Menu Actions Visibility - Coming soon in Git Graph 1.18.0
+Customise which context menu actions are visible. For example, if you only want to hide the rebase action from the branch context menu, a suitable value for this setting is `{ "branch": { "rebaseCurrentOn": false } }`.
+* Setting: `git-graph.contextMenuActionsVisibility`
+* Type: `object`
+
+<details>
+  <summary>Click to show the default value of this configuration setting.</summary>
+
+```
+{
+    "branch": {
+        "checkout": true,
+        "rename": true,
+        "delete": true,
+        "mergeIntoCurrent": true,
+        "rebaseCurrentOn": true,
+        "push": true,
+        "copyName": true
+    },
+    "commit": {
+        "addTag": true,
+        "createBranch": true,
+        "checkout": true,
+        "cherrypick": true,
+        "revert": true,
+        "drop": true,
+        "mergeIntoCurrent": true,
+        "rebaseCurrentOn": true,
+        "reset": true,
+        "copyHash": true
+    },
+    "remoteBranch": {
+        "checkout": true,
+        "delete": true,
+        "fetchIntoLocal": true,
+        "pullIntoCurrent": true,
+        "copyName": true
+    },
+    "stash": {
+        "apply": true,
+        "createBranch": true,
+        "pop": true,
+        "drop": true,
+        "copyName": true,
+        "copyHash": true
+    },
+    "tag": {
+        "viewDetails": true,
+        "delete": true,
+        "push": true,
+        "copyName": true
+    },
+    "uncommittedChanges": {
+        "stash": true,
+        "reset": true,
+        "clean": true,
+        "openSourceControlView": true
+    }
+}
+```
+</details>
+
 ### Custom Branch Glob Patterns
 An array of Custom Branch Glob Patterns to be shown in the 'Branches' dropdown.
 * Setting: `git-graph.customBranchGlobPatterns`
