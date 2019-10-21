@@ -33,7 +33,7 @@ Specifies the order of commits on the Git Graph view. See [git log](https://git-
 
 ### Context Menu Actions Visibility
 #### Coming soon in Git Graph 1.18.0
-Customise which context menu actions are visible. For example, if you want to hide the rebase action from the branch context menu, a suitable value for this setting is `{ "branch": { "rebaseCurrentOn": false } }`.
+Customise which context menu actions are visible. For example, if you want to hide the rebase action from the branch context menu, a suitable value for this setting is `{ "branch": { "rebase": false } }`.
 * Setting: `git-graph.contextMenuActionsVisibility`
 * Type: `object`
 
@@ -46,8 +46,8 @@ Customise which context menu actions are visible. For example, if you want to hi
         "checkout": true,
         "rename": true,
         "delete": true,
-        "mergeIntoCurrent": true,
-        "rebaseCurrentOn": true,
+        "merge": true,
+        "rebase": true,
         "push": true,
         "copyName": true
     },
@@ -58,16 +58,16 @@ Customise which context menu actions are visible. For example, if you want to hi
         "cherrypick": true,
         "revert": true,
         "drop": true,
-        "mergeIntoCurrent": true,
-        "rebaseCurrentOn": true,
+        "merge": true,
+        "rebase": true,
         "reset": true,
         "copyHash": true
     },
     "remoteBranch": {
         "checkout": true,
         "delete": true,
-        "fetchIntoLocal": true,
-        "pullIntoCurrent": true,
+        "fetch": true,
+        "pull": true,
         "copyName": true
     },
     "stash": {
