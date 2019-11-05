@@ -32,7 +32,6 @@ Specifies the order of commits on the Git Graph view. See [git log](https://git-
     * `topo`: Avoid showing commits on multiple lines of history intermixed.
 
 ### Context Menu Actions Visibility
-#### Coming soon in Git Graph 1.18.0
 Customise which context menu actions are visible. For example, if you want to hide the rebase action from the branch context menu, a suitable value for this setting is `{ "branch": { "rebase": false } }`.
 * Setting: `git-graph.contextMenuActionsVisibility`
 * Type: `object`
@@ -136,6 +135,14 @@ An object specifying the default visibility of the Date, Author & Commit columns
     * `Author`: boolean
     * `Commit`: boolean
 
+### Default File View Type
+Sets the default type of File View (Tree or List) used in the Commit Details / Comparison Views. This can be overridden per repository using the controls on the right side of the Commit Details / Comparison Views.
+* Setting: `git-graph.defaultFileViewType`
+* Default: `File Tree`
+* Options:
+    * `File Tree`: Display files in a tree structure
+    * `File List`: Display files in a list (useful for repositories with deep folder structures)
+
 ### Dialog Defaults
 Set the default options on the following dialogs:
 * Add Tag Dialog
@@ -147,6 +154,11 @@ Set the default options on the following dialogs:
         * Setting: `git-graph.dialog.addTag.type`
         * Default: `Annotated`
         * Type: `Annotated` | `Lightweight`
+* Apply Stash Dialog
+    * Default state of the "Reinstate Index" checkbox.
+        * Setting: `git-graph.dialog.applyStash.reinstateIndex`
+        * Default: `false`
+        * Type: Boolean
 * Create Branch Dialog
     * Default state of the "Check out" checkbox.
         * Setting: `git-graph.dialog.createBranch.checkOut`
@@ -159,6 +171,11 @@ Set the default options on the following dialogs:
         * Type: Boolean
     * Default state of the "Squash commits" checkbox.
         * Setting: `git-graph.dialog.merge.squashCommits`
+        * Default: `false`
+        * Type: Boolean
+* Pop Stash Dialog
+    * Default state of the "Reinstate Index" checkbox.
+        * Setting: `git-graph.dialog.popStash.reinstateIndex`
         * Default: `false`
         * Type: Boolean
 * Rebase Dialog
