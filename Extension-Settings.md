@@ -164,6 +164,11 @@ Set the default options on the following dialogs:
         * Setting: `git-graph.dialog.createBranch.checkOut`
         * Default: `false`
         * Type: Boolean
+* Delete Branch Dialog
+    * Default state of the "Force Delete" checkbox.
+        * Setting: `git-graph.dialog.deleteBranch.forceDelete`
+        * Default: `false`
+        * Type: Boolean
 * Merge Dialog
     * Default state of the "Create a new commit even if fast-forward is possible" checkbox.
         * Setting: `git-graph.dialog.merge.noFastForward`
@@ -319,6 +324,12 @@ Show a Status Bar item which opens Git Graph when clicked.
 
 ![Status Bar Item](https://github.com/mhutchie/vscode-git-graph/wiki/resources/statusBarItem.png)
 * Setting: `git-graph.showStatusBarItem`
+* Default: `true`
+* Type: Boolean
+
+### Show Tags
+Show Tags in Git Graph by default. This can be overridden per repository in the Git Graph View's Repository Settings Widget.
+* Setting: `git-graph.showTags`
 * Default: `true`
 * Type: Boolean
 
