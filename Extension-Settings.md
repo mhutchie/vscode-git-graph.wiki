@@ -8,7 +8,7 @@ Automatically center the commit details view when it is opened.
 * Default: `true`
 * Type: Boolean
 
-### Combine Local And Remote Branch Labels
+### Combine Local and Remote Branch Labels
 Combine local and remote branch labels if they refer to the same branch, and are on the same commit.
 * Setting: `git-graph.combineLocalAndRemoteBranchLabels`
 * Default: `true`
@@ -272,8 +272,14 @@ Specifies the maximum depth of subfolders to search when discovering repositorie
 
 Note: Sub-repos are not automatically detected when searching subfolders, however they can be manually added by running the command "Git Graph: Add Git Repository" in the Command Palette.
 
+### Mute Commits that are not ancestors of HEAD
+Display commits that aren't ancestors of the checked-out branch / commit with a muted text color. Muting will only occur if the commit referenced by HEAD is within the loaded commits on the Git Graph View.
+* Setting: `git-graph.muteCommitsThatAreNotAncestorsOfHead`
+* Default: `false`
+* Type: Boolean
+
 ### Mute Merge Commits
-Show merge commits with a muted text color.
+Display merge commits with a muted text color.
 * Setting: `git-graph.muteMergeCommits`
 * Default: `true`
 * Type: Boolean
@@ -286,8 +292,14 @@ Specifies which pane the Visual Studio Code Diff is opened in.
     * `Active`: Open Visual Studio Code Diff in the Active Pane
     * `Beside`: Open Visual Studio Code Diff beside the Active Pane
 
-### Open To The Repo Of The Active Text Editor Document
-Open Git Graph to the repository containing the active Text Editor document.
+### Open Repo to HEAD
+When opening or switching repositories in the Git Graph View, automatically scroll the view to be centered on the commit referenced by HEAD. This will only occur if the commit referenced by HEAD is within the loaded commits on the Git Graph View.
+* Setting: `git-graph.openRepoToHead`
+* Default: `false`
+* Type: Boolean
+
+### Open to the Repo of the Active Text Editor Document
+Open the Git Graph View to the repository containing the active Text Editor document.
 * Setting: `git-graph.openToTheRepoOfTheActiveTextEditorDocument`
 * Default: `false`
 * Type: Boolean
