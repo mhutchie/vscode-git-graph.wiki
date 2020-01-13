@@ -259,10 +259,16 @@ Specifies the path and filename of the Shell executable to be used by the Visual
 * For security reasons, this setting can only be specified in the User Settings, not in the Workspace Settings.
 
 ### Load More Commits
-Specifies the number of commits to load when the "Load More Commits" button is pressed (only shown when more commits are available).
+Specifies the number of additional commits to load when the "Load More Commits" button is pressed, or more commits are automatically loaded.
 * Setting: `git-graph.loadMoreCommits`
 * Default: `100`
 * Type: Positive Integer
+
+### Load More Commits Automatically
+When the view has been scrolled to the bottom, automatically load more commits if they exist (instead of having to press the "Load More Commits" button).
+* Setting: `git-graph.loadMoreCommitsAutomatically`
+* Default: `true`
+* Type: Boolean
 
 ### Max Depth Of Repo Search
 Specifies the maximum depth of subfolders to search when discovering repositories in the workspace.
@@ -328,6 +334,12 @@ Show commits that are only referenced by tags in Git Graph.
 ### Show Current Branch By Default
 Show the current branch by default when Git Graph is opened.
 * Setting: `git-graph.showCurrentBranchByDefault`
+* Default: `false`
+* Type: Boolean
+
+### Show Signature Status
+Show the commit's signature status to the right of the Committer in the Commit Details View (only for signed commits). Hovering over the signature icon displays a tooltip with the signature details. Requires Git (>= 2.4.0) & GPG (or equivalent) to be installed on the same machine that is running Visual Studio Code.
+* Setting: `git-graph.showSignatureStatus`
 * Default: `false`
 * Type: Boolean
 
