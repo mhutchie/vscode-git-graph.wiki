@@ -1,4 +1,4 @@
-## Not Yet Released - Only starting in Git Graph 1.21.x
+## Not Yet Released - Only starting in Git Graph 1.22.x
 
 ### Purpose
 Compatibility Reporting is used generate aggregate compatibility information (e.g. 50% of users are using Git >= 2.17). These insights enable Git Graph to utilise the latest features of Visual Studio Code & Git sooner, and to be further tested on the Operating Systems used by most users.
