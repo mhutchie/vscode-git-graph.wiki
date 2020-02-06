@@ -6,7 +6,7 @@ Extension Setting: `git-graph.customPullRequestProviders`
 
 Format: An array of Pull Request providers. Each provider is comprised of:
 * `name`: A unique, identifying, display name for the provider.
-* `templateUrl`: A template URL that can be used to create a Pull Request, after the `$1` - `$8` variables have been substituted to construct the final URL. The variables `$1` - `$8` are:
+* `templateUrl`: A template URL that can be used to create a Pull Request, after the `$1` - `$7` variables have been substituted to construct the final URL. The variables `$1` - `$7` are:
     * `$1`: Host Root URL
     * `$2`: Source Repository Owner
     * `$3`: Source Repository Name
