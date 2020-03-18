@@ -1,6 +1,6 @@
 ### Coming Soon in Git Graph 1.22.0
 
-Custom Pull Request providers can be configured in addition to the built-in providers (Bitbucket, GitHub & GitLab), so that they can be used with the "Pull Request Creation" Integration.
+Custom Pull Request providers can be configured in addition to the built-in public providers (Bitbucket, GitHub & GitLab), so that they can be used with the "Pull Request Creation" Integration.
 
 Extension Setting: `git-graph.customPullRequestProviders`
 
