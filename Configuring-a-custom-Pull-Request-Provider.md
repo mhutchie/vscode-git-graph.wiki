@@ -16,12 +16,28 @@ Format: An array of Pull Request providers. Each provider is comprised of:
     * `$7`: Destination / Target Repository Project ID _(only used by GitLab)_
     * `$8`: Destination / Target Repository Branch
 
-Example Value:
+Example Values for the built-in public Pull Request providers:
+```
+[
+    {
+        "name": "Bitbucket",
+        "templateUrl": "$1/$2/$3/pull-requests/new?source=$2/$3::$4&dest=$5/$6::$8"
+    }
+]
+```
 ```
 [
     {
         "name": "GitHub",
         "templateUrl": "$1/$5/$6/compare/$8...$2:$4"
+    }
+]
+```
+```
+[
+    {
+        "name": "GitLab",
+        "templateUrl": "$1/$2/$3/-/merge_requests/new?merge_request[source_branch]=$4&merge_request[target_branch]=$8"
     }
 ]
 ```
