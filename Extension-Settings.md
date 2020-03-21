@@ -48,6 +48,7 @@ Customise which context menu actions are visible. For example, if you want to hi
         "merge": true,
         "rebase": true,
         "push": true,
+        "createPullRequest": true,
         "copyName": true
     },
     "commit": {
@@ -60,13 +61,15 @@ Customise which context menu actions are visible. For example, if you want to hi
         "merge": true,
         "rebase": true,
         "reset": true,
-        "copyHash": true
+        "copyHash": true,
+        "copySubject": true
     },
     "remoteBranch": {
         "checkout": true,
         "delete": true,
         "fetch": true,
         "pull": true,
+        "createPullRequest": true,
         "copyName": true
     },
     "stash": {
@@ -107,8 +110,15 @@ An array of custom Emoji Shortcode mappings
 * Type: Array
 * Example: `[{"shortcode": ":sparkles:", "emoji":"✨"}]`
 
+### Custom Pull Request Providers
+An array of custom Pull Request providers that can be used in the \"Pull Request Creation\" Integration. For information on how to configure this setting, see the documentation [here](https://github.com/mhutchie/vscode-git-graph/wiki/Configuring-a-custom-Pull-Request-Provider).
+* Setting: `git-graph.customPullRequestProviders`
+* Default: `[]`
+* Type: Array
+* Example: See the documentation [here](https://github.com/mhutchie/vscode-git-graph/wiki/Configuring-a-custom-Pull-Request-Provider).
+
 ### Date Format
-Specifies the date format to be used in the date column of the graph.
+Specifies the date format to be used in the "Date" column on the Git Graph View.
 * Setting: `git-graph.dateFormat`
 * Default: `Date & Time`
 * Options:
@@ -119,7 +129,7 @@ Specifies the date format to be used in the date column of the graph.
     * `Relative`: Show relative times, for example "5 minutes ago"
 
 ### Date Type
-Specifies the date type to be displayed throughout Git Graph, either the author or commit date.
+Specifies the date type to be displayed in the "Date" column on the Git Graph View.
 * Setting: `git-graph.dateType`
 * Default: `Author Date`
 * Options:
@@ -159,6 +169,11 @@ Set the default options on the following dialogs:
         * Setting: `git-graph.dialog.applyStash.reinstateIndex`
         * Default: `false`
         * Type: Boolean
+* Cherry Pick Dialog
+    * Default state of the "Record Origin" checkbox.
+        * Setting: `git-graph.dialog.cherryPick.recordOrigin`
+        * Default: `false`
+        * Type: Boolean
 * Create Branch Dialog
     * Default state of the "Check out" checkbox.
         * Setting: `git-graph.dialog.createBranch.checkOut`
@@ -170,11 +185,15 @@ Set the default options on the following dialogs:
         * Default: `false`
         * Type: Boolean
 * Merge Dialog
+    * Default state of the "No Commit" checkbox.
+        * Setting: `git-graph.dialog.merge.noCommit`
+        * Default: `false`
+        * Type: Boolean
     * Default state of the "Create a new commit even if fast-forward is possible" checkbox.
         * Setting: `git-graph.dialog.merge.noFastForward`
         * Default: `true`
         * Type: Boolean
-    * Default state of the "Squash commits" checkbox.
+    * Default state of the "Squash Commits" checkbox.
         * Setting: `git-graph.dialog.merge.squashCommits`
         * Default: `false`
         * Type: Boolean
