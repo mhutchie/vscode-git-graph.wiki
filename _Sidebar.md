@@ -14,4 +14,4 @@ Contributing Information:
 * [Codebase Outline](https://github.com/mhutchie/vscode-git-graph/wiki/Codebase-Outline)
 * [Code of Conduct](https://github.com/mhutchie/vscode-git-graph/blob/master/CODE_OF_CONDUCT.md)
 
-If you have any questions about Git Graph, please chat with us on [Gitter](https://gitter.im/mhutchie/vscode-git-graph)!
+If you have any questions about Git Graph, please chat with us on [![Join the Discord Server](https://img.shields.io/badge/Discord-Join%20the%20Discord%20Server-brightgreen.svg?logo=discord)](https://discord.gg/ZRRDYzt)!
