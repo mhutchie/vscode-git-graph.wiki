@@ -7,10 +7,12 @@ _Accessed by right clicking on a commit._
 - Checkout...
 - Cherry Pick...
 - Revert...
+- Drop... _(if topologically possible)_
 - Merge into current branch...
 - Rebase current branch on this Commit...
 - Reset current branch to this Commit...
 - Copy Commit Hash to Clipboard
+- Copy Commit Subject to Clipboard
 
 ## Uncommitted Changes Context Menu
 _Accessed by right clicking on the uncommitted changes._
@@ -27,12 +29,16 @@ _Accessed by right clicking on a local branches label._
 - Merge into current branch...
 - Rebase current branch on Branch...
 - Push Branch... _(if remotes exist)_
+- Create Pull Request... _(if Pull Request Creation is configured)_
+- Create Archive
 - Copy Branch Name to Clipboard
 
 ## Branch Context Menu (Local & Checked Out)
 _Accessed by right clicking on a local branches label._
 - Rename Branch...
 - Push Branch... _(if remotes exist)_
+- Create Pull Request... _(if Pull Request Creation is configured)_
+- Create Archive
 - Copy Branch Name to Clipboard
 
 ## Branch Context Menu (Remote)
@@ -41,6 +47,8 @@ _Accessed by right clicking on a remote branches label._
 - Delete Remote Branch...
 - Fetch into local branch... _(if a local branch shares the same name, and it is not checked out)_
 - Pull into current branch...
+- Create Pull Request
+- Create Archive
 - Copy Branch Name to Clipboard
 
 ## Stash Context Menu
@@ -57,6 +65,7 @@ _Accessed by right clicking on a tag label._
 - View Details _(if annotated tag)_
 - Delete Tag...
 - Push Tag... _(if remotes exist)_
+- Create Archive
 - Copy Tag Name to Clipboard
 
 ## Column Visibility Context Menu
