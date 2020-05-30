@@ -49,6 +49,7 @@ Customise which context menu actions are visible. For example, if you want to hi
         "rebase": true,
         "push": true,
         "createPullRequest": true,
+        "createArchive": true,
         "copyName": true
     },
     "commit": {
@@ -70,6 +71,7 @@ Customise which context menu actions are visible. For example, if you want to hi
         "fetch": true,
         "pull": true,
         "createPullRequest": true,
+        "createArchive": true,
         "copyName": true
     },
     "stash": {
@@ -84,6 +86,7 @@ Customise which context menu actions are visible. For example, if you want to hi
         "viewDetails": true,
         "delete": true,
         "push": true,
+        "createArchive": true,
         "copyName": true
     },
     "uncommittedChanges": {
@@ -264,6 +267,12 @@ Specifies the style of the transitions between branches on the graph.
     * `rounded`: Use smooth curves when transitioning between branches on the graph
     * `angular`: Use angular lines when transitioning between branches on the graph
 
+### Include Commits Mentioned By Reflogs
+Include commits only mentioned by reflogs in the Git Graph View (only applies when showing all branches). This can be overridden per repository in the Git Graph View's Repository Settings Widget.
+* Setting: `git-graph.includeCommitsMentionedByReflogs`
+* Default: `false`
+* Type: Boolean
+
 ### Initial Load Commits
 Specifies the number of commits to initially load.
 * Setting: `git-graph.initialLoadCommits`
@@ -309,13 +318,28 @@ Display merge commits with a muted text color.
 * Default: `true`
 * Type: Boolean
 
+### Only Follow First Parent
+Only follow the first parent of commits when discovering the commits to load in the Git Graph View. See [--first-parent](https://git-scm.com/docs/git-log#Documentation/git-log.txt---first-parent) to find out more about this setting.
+* Setting: `git-graph.onlyFollowFirstParent`
+* Default: `false`
+* Type: Boolean
+
 ### Open Diff Tab Location
-Specifies which pane the Visual Studio Code Diff is opened in.
+Specifies which Editor Group the Visual Studio Code Diff View is opened in.
 * Setting: `git-graph.openDiffTabLocation`
 * Default: `Active`
 * Options:
-    * `Active`: Open Visual Studio Code Diff in the Active Pane
-    * `Beside`: Open Visual Studio Code Diff beside the Active Pane
+    * `Active`: Open the Visual Studio Code Diff View in the Active Editor Group.
+    * `Beside`: Open the Visual Studio Code Diff View beside the Active Editor Group.
+    * `One`: Open the Visual Studio Code Diff View in the First Editor Group.
+    * `Two`: Open the Visual Studio Code Diff View in the Second Editor Group.
+    * `Three`: Open the Visual Studio Code Diff View in the Third Editor Group.
+    * `Four`: Open the Visual Studio Code Diff View in the Fourth Editor Group.
+    * `Five`: Open the Visual Studio Code Diff View in the Fifth Editor Group.
+    * `Six`: Open the Visual Studio Code Diff View in the Sixth Editor Group.
+    * `Seven`: Open the Visual Studio Code Diff View in the Seventh Editor Group.
+    * `Eight`: Open the Visual Studio Code Diff View in the Eighth Editor Group.
+    * `Nine`: Open the Visual Studio Code Diff View in the Ninth Editor Group.
 
 ### Open Repo to HEAD
 When opening or switching repositories in the Git Graph View, automatically scroll the view to be centered on the commit referenced by HEAD. This will only occur if the commit referenced by HEAD is within the loaded commits on the Git Graph View.
@@ -363,7 +387,7 @@ Show the commit's signature status to the right of the Committer in the Commit D
 * Type: Boolean
 
 ### Show Status Bar Item
-Show a Status Bar item which opens Git Graph when clicked.
+Show a Status Bar Item that opens the Git Graph View when clicked.
 
 ![Status Bar Item](https://github.com/mhutchie/vscode-git-graph/wiki/resources/statusBarItem.png)
 * Setting: `git-graph.showStatusBarItem`
@@ -377,8 +401,14 @@ Show Tags in Git Graph by default. This can be overridden per repository in the 
 * Type: Boolean
 
 ### Show Uncommitted Changes
-Show uncommitted changes (set to false to decrease load time on large repositories).
+Show uncommitted changes. If you work on large repositories, disabling this setting can reduce the load time of the Git Graph View.
 * Setting: `git-graph.showUncommittedChanges`
+* Default: `true`
+* Type: Boolean
+
+### Show Untracked Files
+Show untracked files when viewing the uncommitted changes. If you work on large repositories, disabling this setting can reduce the load time of the Git Graph View.
+* Setting: `git-graph.showUntrackedFiles`
 * Default: `true`
 * Type: Boolean
 
