@@ -230,6 +230,12 @@ Set the default options on the following dialogs:
         * Default: `true`
         * Type: Boolean
 
+### Enhanced Accessibility
+Visual file change A|M|D|R|U indicators in the Commit Details View for users with colour blindness. In the future, this setting will enable any additional accessibility related features of Git Graph that aren't enabled by default.
+* Setting: `git-graph.enhancedAccessibility`
+* Default: `false` (disabled)
+* Type: Boolean
+
 ### Fetch And Prune
 Before fetching from remote(s) using the Fetch button on the Git Graph View Control Bar, remove any remote-tracking references that no longer exist on the remote(s).
 * Setting: `git-graph.fetchAndPrune`
