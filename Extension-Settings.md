@@ -14,6 +14,12 @@ Combine local and remote branch labels if they refer to the same branch, and are
 * Default: `true`
 * Type: Boolean
 
+### Commit Details View File Tree Compact Folders
+Render the File Tree in the Commit Details / Comparison View in a compacted form, such that folders with a single child folder are compressed into a single combined folder element.
+* Setting: `git-graph.commitDetailsViewFileTreeCompactFolders`
+* Default: `true`
+* Type: Boolean
+
 ### Commit Details View Location
 Specifies where the Commit Details View is rendered in Git Graph view.
 * Setting: `git-graph.commitDetailsViewLocation`
@@ -69,6 +75,7 @@ Customise which context menu actions are visible. For example, if you want to hi
         "checkout": true,
         "delete": true,
         "fetch": true,
+        "merge": true,
         "pull": true,
         "createPullRequest": true,
         "createArchive": true,
@@ -177,6 +184,10 @@ Set the default options on the following dialogs:
         * Setting: `git-graph.dialog.cherryPick.recordOrigin`
         * Default: `false`
         * Type: Boolean
+    * Default state of the "No Commit" checkbox.
+        * Setting: `git-graph.dialog.cherryPick.noCommit`
+        * Default: `false`
+        * Type: Boolean
 * Create Branch Dialog
     * Default state of the "Check out" checkbox.
         * Setting: `git-graph.dialog.createBranch.checkOut`
@@ -200,11 +211,28 @@ Set the default options on the following dialogs:
         * Setting: `git-graph.dialog.merge.squashCommits`
         * Default: `false`
         * Type: Boolean
+    * The message format used for the squashed commit (when the "Squash Commits" option is selected).
+        * Setting: `git-graph.dialog.merge.squashMessageFormat`
+        * Default: `Default`
+        * Type: `Default` | `Git SQUASH_MSG`
 * Pop Stash Dialog
     * Default state of the "Reinstate Index" checkbox.
         * Setting: `git-graph.dialog.popStash.reinstateIndex`
         * Default: `false`
         * Type: Boolean
+* Pull Branch Dialog
+    * Default state of the "Create a new commit even if fast-forward is possible" checkbox.
+        * Setting: `git-graph.dialog.pullBranch.noFastForward`
+        * Default: `false`
+        * Type: Boolean
+    * Default state of the "Squash Commits" checkbox.
+        * Setting: `git-graph.dialog.pullBranch.squashCommits`
+        * Default: `false`
+        * Type: Boolean
+    * The message format used for the squashed commit (when the "Squash Commits" option is selected).
+        * Setting: `git-graph.dialog.pullBranch.squashMessageFormat`
+        * Default: `Default`
+        * Type: `Default` | `Git SQUASH_MSG`
 * Rebase Dialog
     * Default state of the "Ignore Date (non-interactive rebase only)" checkbox.
         * Setting: `git-graph.dialog.rebase.ignoreDate`
@@ -286,7 +314,7 @@ Specifies the number of commits to initially load.
 * Type: Positive Integer
 
 ### Integrated Terminal Shell
-Specifies the path and filename of the Shell executable to be used by the Visual Studio Code Integrated Terminal, when opened by Git Graph during Interactive Rebase's. For example, to use Git Bash on Windows this setting would commonly be set to `C:\Program Files\Git\bin\bash.exe`. If this setting is left blank, the default Shell is used.
+Specifies the path and filename of the Shell executable to be used by the Visual Studio Code Integrated Terminal, when it is opened by Git Graph. For example, to use Git Bash on Windows this setting would commonly be set to `C:\Program Files\Git\bin\bash.exe`. If this setting is left blank, the default Shell is used.
 * Setting: `git-graph.integratedTerminalShell`
 * Default: ""
 * Type: String
@@ -367,6 +395,14 @@ Specifies how branch and tag reference labels are aligned for each commit.
     * `Normal`: Show branch & tag labels on the left of the commit message in the 'Description' column.
     * `Branches (on the left) & Tags (on the right)`: Show branch labels on the left of the commit message in the 'Description' column, and tag labels on the right.
     * `Branches (aligned to the graph) & Tags (on the right)`: Show branch labels aligned to the graph in the 'Graph' column, and tag labels on the right in the 'Description' column.
+
+### Repository Dropdown Order
+Specifies the order that repositories are sorted in the repository dropdown on the Git Graph View (only visible when more than one repository exists in the current Visual Studio Code Workspace).
+* Setting: `git-graph.repositoryDropdownOrder`
+* Default: `Full Path`
+* Options:
+    * `Full Path`: Sort repositories alphabetically by the full path of the repository.
+    * `Name`: Sort repositories alphabetically by the name of the repository.
 
 ### Retain Context When Hidden
 Specifies if the Git Graph view Visual Studio Code context is kept when the panel is no longer visible (e.g. moved to background tab). Enabling this setting will make Git Graph load significantly faster when switching back to the Git Graph tab, however has a higher memory overhead.
