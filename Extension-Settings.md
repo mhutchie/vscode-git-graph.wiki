@@ -289,12 +289,31 @@ Specifies the style of the transitions between branches on the graph.
     * `rounded`: Use smooth curves when transitioning between branches on the graph.
     * `angular`: Use angular lines when transitioning between branches on the graph.
 
+#### Uncommitted Changes
+Specifies how the Uncommitted Changes are displayed on the graph.
+
+| Open Circle at the Uncommitted Changes | Open Circle at the Checked Out Commit |
+|:-------:|:-------:|
+|![Open Circle at the Uncommitted Changes](https://github.com/mhutchie/vscode-git-graph/wiki/resources/open-circle-at-the-uncommitted-changes.png)|![Open Circle at the Checked Out Commit](https://github.com/mhutchie/vscode-git-graph/wiki/resources/open-circle-at-checked-out-commit.png)|
+
+* Setting: `git-graph.graph.uncommittedChanges`
+* Default: `Open Circle at the Uncommitted Changes`
+* Options:
+    * `Open Circle at the Uncommitted Changes`: Display the Uncommitted Changes as a grey open circle, connected to the commit referenced by HEAD with a solid grey line. The current file system's state is therefore always displayed as an open circle.
+    * `Open Circle at the Checked Out Commit`: Display the Uncommitted Changes as a grey closed circle, connected to the commit referenced by HEAD with a dotted grey line. The commit referenced by HEAD is therefore always displayed as an open circle.
+
 ### Integrated Terminal Shell
 Specifies the path and filename of the Shell executable to be used by the Visual Studio Code Integrated Terminal, when it is opened by Git Graph. For example, to use Git Bash on Windows this setting would commonly be set to `C:\Program Files\Git\bin\bash.exe`. If this setting is left blank, the default Shell is used.
 * Setting: `git-graph.integratedTerminalShell`
 * Default: ""
 * Type: String
 * For security reasons, this setting can only be specified in the User Settings, not in the Workspace Settings.
+
+### Markdown
+Parse and render a frequently used subset of inline Markdown formatting rules in commit messages and tag details (bold, italics, bold & italics, and inline code blocks).
+* Setting: `git-graph.markdown`
+* Default: `true`
+* Type: Boolean
 
 ### Max Depth Of Repo Search
 Specifies the maximum depth of subfolders to search when discovering repositories in the workspace.

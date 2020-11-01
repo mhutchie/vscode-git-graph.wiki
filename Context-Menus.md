@@ -73,3 +73,10 @@ _Accessed by right clicking on the column headers._
 - Date
 - Author
 - Commit
+
+## Commit Details View File Context Menu
+_Accessed by right clicking on a file on the right side of the Commit Details View._
+- View Diff
+- View File at this Revision
+- Open File
+- Copy File Path to the Clipboard
