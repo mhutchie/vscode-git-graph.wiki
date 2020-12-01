@@ -309,6 +309,32 @@ Specifies the path and filename of the Shell executable to be used by the Visual
 * Type: String
 * For security reasons, this setting can only be specified in the User Settings, not in the Workspace Settings.
 
+### Keyboard Shortcuts
+
+#### Find
+The keybinding for the keyboard shortcut that opens the Find Widget in the Git Graph View.
+* Setting: `git-graph.keyboardShortcut.find`
+* Default: `CTRL/CMD + F`
+* Type: Enum `CTRL/CMD + [A-Z]`
+
+#### Refresh
+The keybinding for the keyboard shortcut that refreshes the Git Graph View.
+* Setting: `git-graph.keyboardShortcut.refresh`
+* Default: `CTRL/CMD + R`
+* Type: Enum `CTRL/CMD + [A-Z]`
+
+#### Scroll To Head
+The keybinding for the keyboard shortcut that scrolls the Git Graph View to be centered on the commit referenced by HEAD.
+* Setting: `git-graph.keyboardShortcut.scrollToHead`
+* Default: `CTRL/CMD + H`
+* Type: Enum `CTRL/CMD + [A-Z]`
+
+#### Scroll To Stash
+The keybinding for the keyboard shortcut that scrolls the Git Graph View to the first (or next) stash in the loaded commits. The Shift Key Modifier can be applied to this keybinding to scroll the Git Graph View to the last (or previous) stash in the loaded commits.
+* Setting: `git-graph.keyboardShortcut.scrollToStash`
+* Default: `CTRL/CMD + S`
+* Type: Enum `CTRL/CMD + [A-Z]`
+
 ### Markdown
 Parse and render a frequently used subset of inline Markdown formatting rules in commit messages and tag details (bold, italics, bold & italics, and inline code blocks).
 * Setting: `git-graph.markdown`
@@ -470,6 +496,12 @@ Show Remote Branches in Git Graph by default. This can be overridden per reposit
 * Default: `true`
 * Type: Boolean
 
+#### Show Remote Heads
+Show Remote HEAD Symbolic References in Git Graph (e.g. "origin/HEAD").
+* Setting: `git-graph.repository.showRemoteHeads`
+* Default: `true`
+* Type: Boolean
+
 #### Show Tags
 Show Tags in Git Graph by default. This can be overridden per repository in the Git Graph View's Repository Settings Widget.
 * Setting: `git-graph.repository.showTags`
@@ -486,6 +518,18 @@ Show uncommitted changes. If you work on large repositories, disabling this sett
 Show untracked files when viewing the uncommitted changes. If you work on large repositories, disabling this setting can reduce the load time of the Git Graph View.
 * Setting: `git-graph.repository.showUntrackedFiles`
 * Default: `true`
+* Type: Boolean
+
+#### Sign: Commits
+Enables commit signing with GPG or X.509.
+* Setting: `git-graph.repository.sign.commits`
+* Default: `false`
+* Type: Boolean
+
+#### Sign: Tags
+Enables tag signing with GPG or X.509.
+* Setting: `git-graph.repository.sign.tags`
+* Default: `false`
 * Type: Boolean
 
 #### Use Mailmap
