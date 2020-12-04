@@ -17,9 +17,18 @@ Thank you to all current and future supporters of Git Graph!
 
 | Tier | Price | Select |
 |--|--|--|
-| Git Graph One-Time Supporter | $1 (AUD) | [Select](https://vscode-git-graph.memberful.com/checkout?plan=57356&price=1) |
-| Git Graph One-Time Supporter (Silver) | $2 (AUD) | [Select](https://vscode-git-graph.memberful.com/checkout?plan=57356&price=2) |
-| Git Graph One-Time Supporter (Gold) | $5 (AUD) | [Select](https://vscode-git-graph.memberful.com/checkout?plan=57356&price=5) |
-| Git Graph One-Time Supporter (Platinum) | $10 (AUD) | [Select](https://vscode-git-graph.memberful.com/checkout?plan=57356&price=10) |
+| Git Graph One-Time Supporter | $2 (AUD) | [Select](https://vscode-git-graph.memberful.com/checkout?plan=57356&price=2) |
+| Git Graph One-Time Supporter (Silver) | $5 (AUD) | [Select](https://vscode-git-graph.memberful.com/checkout?plan=57356&price=5) |
+| Git Graph One-Time Supporter (Gold) | $10 (AUD) | [Select](https://vscode-git-graph.memberful.com/checkout?plan=57356&price=10) |
+| Git Graph One-Time Supporter (Platinum) | $20 (AUD) | [Select](https://vscode-git-graph.memberful.com/checkout?plan=57356&price=20) |
+
+### Git Graph Supporters
+<table>
+    <tr>
+        <td align="center">
+            <a href="https://github.com/marco-m">Marco Molteni<br/><img src="https://avatars.githubusercontent.com/marco-m?s=64"></a>
+        </td>
+    </tr>
+</table>
 
 For any other questions related to supporting Git Graph, please contact me at mhutchie@16right.com.
