@@ -28,6 +28,9 @@ Thank you to all current and future supporters of Git Graph!
         <td align="center">
             <a href="https://github.com/marco-m">Marco Molteni<br/><img src="https://avatars.githubusercontent.com/marco-m?s=64"></a>
         </td>
+        <td align="center">
+            <a href="https://github.com/rbalet">Raphaël Balet<br/><img src="https://avatars.githubusercontent.com/rbalet?s=64"></a>
+        </td>
     </tr>
 </table>
 
