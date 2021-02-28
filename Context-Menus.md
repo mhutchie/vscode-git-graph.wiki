@@ -31,6 +31,8 @@ _Accessed by right clicking on a local branches label._
 - Push Branch... _(if remotes exist)_
 - Create Pull Request... _(if Pull Request Creation is configured)_
 - Create Archive
+- Select in Branches Dropdown
+- Unselect in Branches Dropdown
 - Copy Branch Name to Clipboard
 
 ## Branch Context Menu (Local & Checked Out)
@@ -39,6 +41,8 @@ _Accessed by right clicking on a local branches label._
 - Push Branch... _(if remotes exist)_
 - Create Pull Request... _(if Pull Request Creation is configured)_
 - Create Archive
+- Select in Branches Dropdown
+- Unselect in Branches Dropdown
 - Copy Branch Name to Clipboard
 
 ## Branch Context Menu (Remote)
@@ -49,6 +53,8 @@ _Accessed by right clicking on a remote branches label._
 - Pull into current branch...
 - Create Pull Request
 - Create Archive
+- Select in Branches Dropdown
+- Unselect in Branches Dropdown
 - Copy Branch Name to Clipboard
 
 ## Stash Context Menu
@@ -80,3 +86,12 @@ _Accessed by right clicking on a file on the right side of the Commit Details Vi
 - View File at this Revision
 - Open File
 - Copy File Path to the Clipboard
+
+## External Link Context Menu
+_Accessed by right clicking on an external link (e.g. Issue Links, URL's in commit messages, author email addresses)._
+- Open URL
+- Copy URL to Clipboard
+
+## Internal Link Context Menu
+_Accessed by right clicking on an internal link (e.g. Parent Commit Hashes)._
+- Follow Internal Link
