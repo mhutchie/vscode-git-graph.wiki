@@ -51,6 +51,8 @@ Customise which context menu actions are visible. For example, if you want to hi
         "push": true,
         "createPullRequest": true,
         "createArchive": true,
+        "selectInBranchesDropdown": true,
+        "unselectInBranchesDropdown": true,
         "copyName": true
     },
     "commit": {
@@ -74,6 +76,8 @@ Customise which context menu actions are visible. For example, if you want to hi
         "pull": true,
         "createPullRequest": true,
         "createArchive": true,
+        "selectInBranchesDropdown": true,
+        "unselectInBranchesDropdown": true,
         "copyName": true
     },
     "stash": {
@@ -499,6 +503,12 @@ Show Remote Branches in Git Graph by default. This can be overridden per reposit
 #### Show Remote Heads
 Show Remote HEAD Symbolic References in Git Graph (e.g. "origin/HEAD").
 * Setting: `git-graph.repository.showRemoteHeads`
+* Default: `true`
+* Type: Boolean
+
+#### Show Stashes
+Show Stashes in Git Graph by default. This can be overridden per repository in the Git Graph View's Repository Settings Widget.
+* Setting: `git-graph.repository.showStashes`
 * Default: `true`
 * Type: Boolean
 
