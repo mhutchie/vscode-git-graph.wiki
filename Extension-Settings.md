@@ -186,6 +186,16 @@ Set the default options on the following dialogs:
         * Setting: `git-graph.dialog.createBranch.checkOut`
         * Default: `false`
         * Type: Boolean
+* Delete Branch Dialog
+    * Default state of the "Force Delete" checkbox.
+        * Setting: `git-graph.dialog.deleteBranch.forceDelete`
+        * Default: `false`
+        * Type: Boolean
+* Fetch into Local Branch Dialog
+    * Default state of the "Force Fetch" checkbox.
+        * Setting: `git-graph.dialog.fetchIntoLocalBranch.forceFetch`
+        * Default: `false`
+        * Type: Boolean
 * Fetch Remote Dialog
     * Default state of the "Prune" checkbox.
         * Setting: `git-graph.dialog.fetchRemote.prune`
@@ -193,11 +203,6 @@ Set the default options on the following dialogs:
         * Type: Boolean
     * Default state of the "Prune Tags" checkbox.
         * Setting: `git-graph.dialog.fetchRemote.pruneTags`
-        * Default: `false`
-        * Type: Boolean
-* Delete Branch Dialog
-    * Default state of the "Force Delete" checkbox.
-        * Setting: `git-graph.dialog.deleteBranch.forceDelete`
         * Default: `false`
         * Type: Boolean
 * Merge Dialog
@@ -259,6 +264,16 @@ Set the default options on the following dialogs:
         * Setting: `git-graph.dialog.stashUncommittedChanges.includeUntracked`
         * Default: `true`
         * Type: Boolean
+
+General configuration that applies across all dialogs:
+* Reference Input Space Substitution
+    * Specifies a substitution that is automatically performed when space characters are entered or pasted into reference inputs on dialogs (e.g. Create Branch, Add Tag, etc.).
+    * Setting: `git-graph.dialog.general.referenceInputSpaceSubstitution`
+    * Default: `None`
+    * Options:
+        * `None`: Don't replace spaces.
+        * `Hyphen`: Replace space characters with hyphens, for example: "new branch" -> "new-branch".
+        * `Underscore`: Replace space characters with underscores, for example: "new branch" -> "new_branch".
 
 ### Enhanced Accessibility
 Visual file change A|M|D|R|U indicators in the Commit Details View for users with colour blindness. In the future, this setting will enable any additional accessibility related features of Git Graph that aren't enabled by default.
@@ -551,10 +566,11 @@ Respect [.mailmap](https://git-scm.com/docs/git-check-mailmap#_mapping_authors) 
 ### Repository Dropdown Order
 Specifies the order that repositories are sorted in the repository dropdown on the Git Graph View (only visible when more than one repository exists in the current Visual Studio Code Workspace).
 * Setting: `git-graph.repositoryDropdownOrder`
-* Default: `Full Path`
+* Default: `Workspace Full Path`
 * Options:
     * `Full Path`: Sort repositories alphabetically by the full path of the repository.
     * `Name`: Sort repositories alphabetically by the name of the repository.
+    * `Workspace Full Path`: Sort repositories according to the Visual Studio Code Workspace Folder order, then alphabetically by the full path of the repository.
 
 ### Retain Context When Hidden
 Specifies if the Git Graph View's Visual Studio Code context is kept when the panel is no longer visible (e.g. moved to background tab). Enabling this setting will make Git Graph load significantly faster when switching back to the Git Graph tab, however has a higher memory overhead.
