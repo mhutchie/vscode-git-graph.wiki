@@ -22,7 +22,7 @@ _Accessed by right clicking on the uncommitted changes._
 - Open Source Control View
 
 ## Branch Context Menu (Local & Not Checked Out)
-_Accessed by right clicking on a local branches label._
+_Accessed by right clicking on a local branch's label._
 - Checkout Branch
 - Rename Branch...
 - Delete Branch...
@@ -36,7 +36,7 @@ _Accessed by right clicking on a local branches label._
 - Copy Branch Name to Clipboard
 
 ## Branch Context Menu (Local & Checked Out)
-_Accessed by right clicking on a local branches label._
+_Accessed by right clicking on a local branch's label._
 - Rename Branch...
 - Push Branch... _(if remotes exist)_
 - Create Pull Request... _(if Pull Request Creation is configured)_
@@ -46,7 +46,7 @@ _Accessed by right clicking on a local branches label._
 - Copy Branch Name to Clipboard
 
 ## Branch Context Menu (Remote)
-_Accessed by right clicking on a remote branches label._
+_Accessed by right clicking on a remote branch's label._
 - Checkout Branch...
 - Delete Remote Branch...
 - Fetch into local branch... _(if a local branch shares the same name, and it is not checked out)_
@@ -84,8 +84,10 @@ _Accessed by right clicking on the column headers._
 _Accessed by right clicking on a file on the right side of the Commit Details View._
 - View Diff
 - View File at this Revision
+- View Diff with Working File
 - Open File
-- Copy File Path to the Clipboard
+- Copy Absolute File Path to Clipboard
+- Copy Relative File Path to Clipboard
 
 ## External Link Context Menu
 _Accessed by right clicking on an external link (e.g. Issue Links, URL's in commit messages, author email addresses)._
