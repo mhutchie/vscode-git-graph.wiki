@@ -31,6 +31,9 @@ Thank you to all current and future supporters of Git Graph!
         <td align="center">
             <a href="https://github.com/rbalet">Raphaël Balet<br/><img src="https://avatars.githubusercontent.com/rbalet?s=64"></a>
         </td>
+        <td align="center">
+            <a href="https://gitlab.com/Chrismettal">Chrismettal<br/><img src="https://secure.gravatar.com/avatar/6c3114c5f680cee0599de5502f41c204?s=64&d=identicon"></a>
+        </td>
     </tr>
 </table>
 
